@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<!-- Root Node: Menggunakan VBox agar elemen menumpuk ke bawah rapi -->
+
+<AnchorPane prefWidth="300.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.admin.AdminKursusItemController">
+   <children>
+      <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+         <children>
+            
+            <!-- 1. HEADER WARNA (Color Bar) -->
+            <!-- Bisa diubah warnanya lewat Controller sesuai kategori -->
+            <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+            
+            <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+               <padding>
+                  <Insets left="20.0" right="20.0" top="20.0" />
+               </padding>
+               <children>
+                  
+                  <!-- 2. KATEGORI & HARGA (Baris Atas) -->
+                  <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                     <children>
+                        <!-- Label Kategori (Badge Style) -->
+                        <Label fx:id="kategori" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                           <font>
+                              <Font name="System Bold" size="10.0" />
+                           </font>
+                           <padding>
+                              <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                           </padding>
+                        </Label>
+                        
+                        <!-- Spacer (Pemisah biar harga mentok kanan) -->
+                        <Region HBox.hgrow="ALWAYS" />
+                        
+                        <!-- Label Harga -->
+                        <Label fx:id="harga" text="Rp 150.000" textFill="#f59e0b">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  
+                  <!-- 3. JUDUL KURSUS -->
+                  <Label fx:id="namaKursus" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label fx:id="pengajar" text="Eko Kurniawan" textFill="#cbd5e1">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                     <graphic>
+                        
+                        <!-- 4. NAMA PENGAJAR -->
+                        <Label text="Pengajar:" textFill="#94a3b8">
+                           <font>
+                              <Font size="12.0" />
+                           </font>
+                        </Label>
+                     </graphic>
+                  </Label>
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+               <children>
+                  <Button fx:id="viewButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                     <graphic>
+                        <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                     </graphic>
+                     <padding>
+                        <Insets bottom="6.0" top="6.0" />
+                     </padding>
+                  </Button>
+                  <Button fx:id="deleteButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                     <graphic>
+                        <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                     </graphic>
+                     <padding>
+                        <Insets bottom="6.0" top="6.0" />
+                     </padding>
+                  </Button>
+                  <Button fx:id="editButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                     <graphic>
+                        <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                     </graphic>
+                     <padding>
+                        <Insets bottom="6.0" top="6.0" />
+                     </padding>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+         
+         <!-- Efek Bayangan (Shadow) -->
+         <effect>
+            <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+               <color>
+                  <Color opacity="0.15" />
+               </color>
+            </DropShadow>
+         </effect>
+      </VBox>
+   </children>
+</AnchorPane>

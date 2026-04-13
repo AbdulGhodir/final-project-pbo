@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.admin.AdminStudentController">
+   <children>
+      <Group>
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2d3250" height="800.0" stroke="BLACK" strokeType="INSIDE" width="230.0" />
+            <Rectangle arcHeight="20.0" arcWidth="20.0" fill="#f9b17a" height="45.0" layoutX="17.0" layoutY="524.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="195.0" />
+            <Group layoutX="78.0" layoutY="48.0">
+               <children>
+                  <Label fx:id="namaLabel" layoutX="-1.0" layoutY="6.0" text="Abdul Ghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameLabel" layoutY="32.0" text="abdulghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="12.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Circle centerX="27.0" centerY="30.0" layoutX="14.0" layoutY="44.0" radius="27.0" stroke="BLACK" strokeType="INSIDE">
+               <fill>
+                  <LinearGradient endX="1.0" endY="0.7045454563516559" startX="0.29545456171035767" startY="0.606060569936579">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color green="0.5166666507720947" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+            </Circle>
+            <Label fx:id="dashboardButton" accessibleRole="BUTTON" layoutX="66.0" layoutY="185.0" onMouseClicked="#dashboardClick" text="Dashboard" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="245.0">
+               <children>
+                  <Label text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="24.0" text="Kursus" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Label fx:id="kelolaKursusButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="311.0" onMouseClicked="#kelolaKursusClick" text="Kelola Kursus" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Label fx:id="kelolaKategoriButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="356.0" onMouseClicked="#kelolaKategoriClick" text="Kelola Kategori" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="428.0">
+               <children>
+                  <Label layoutY="-5.0" text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="19.0" text="Pengguna" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="kelolaPengajarButton" accessibleRole="BUTTON" layoutX="29.0" layoutY="61.0" onMouseClicked="#kelolaPengajarClick" text="Kelola Pengajar" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Label>
+                  <Label fx:id="kelolaAnggotaButton" accessibleRole="BUTTON" layoutX="29.0" layoutY="106.0" onMouseClicked="#kelolaAnggotaClick" text="Kelola Anggota" textFill="#2d3250">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Label>
+               </children>
+            </Group>
+            <Button fx:id="logoutButton" ellipsisString="" layoutX="45.0" layoutY="715.0" mnemonicParsing="false" onAction="#onLogoutButtonClick" prefHeight="40.0" prefWidth="140.0" style="-fx-background-color: red; -fx-background-radius: 12;" text="Logout" textFill="WHITE">
+               <font>
+                  <Font name="Helvetica" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </Group>
+      <Label layoutX="300.0" layoutY="50.0" text="Daftar Murid" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="30.0" />
+         </font>
+      </Label>
+      <Button layoutX="300.0" layoutY="110.0" mnemonicParsing="false" onAction="#onTambahMuridButtonClick" prefHeight="45.0" prefWidth="230.0" style="-fx-background-color: #f9b17a; -fx-background-radius: 20;" text="Tambah Murid" textFill="#2d3250">
+         <font>
+            <Font name="HelveticaCE-Bold" size="20.0" />
+         </font>
+      </Button>
+      <Rectangle arcHeight="30.0" arcWidth="30.0" fill="#2d3250" height="580.0" layoutX="300.0" layoutY="182.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="940.0" />
+      <HBox alignment="CENTER" layoutX="320.0" layoutY="190.0" prefHeight="50.0" prefWidth="900.0" spacing="10.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 2 0;">
+         <children>
+            <Label alignment="CENTER" prefWidth="250.0" text="Nama" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="250.0" text="Username" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="250.0" text="Jumlah Kursus Diikuti" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;" visible="false">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <image>
+                  <Image url="@../images/view.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="861.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;" visible="false">
+               <image>
+                  <Image url="@../images/delete.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="875.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;" visible="false">
+               <image>
+                  <Image url="@../images/edit.png" />
+               </image>
+            </ImageView>
+         </children>
+         <padding>
+            <Insets right="10.0" />
+         </padding>
+      </HBox>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="320.0" layoutY="240.0" prefHeight="500.0" prefWidth="915.0" style="-fx-base: #2d3250; -fx-background-color: transpare; -fx-background: transparent;">
+         <content>
+            <VBox fx:id="listAllStudent" fillWidth="false" maxWidth="900.0" style="-fx-background-color: transparent;">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="70.0" prefWidth="900.0" spacing="10.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 1 0;">
+                     <children>
+                        <Label alignment="CENTER" prefWidth="250.0" text="Annisa Azzahra" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="250.0" text="anra_av" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="250.0" text="99" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;">
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                           <image>
+                              <Image url="@../images/view.png" />
+                           </image>
+                        </ImageView>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="861.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;">
+                           <image>
+                              <Image url="@../images/delete.png" />
+                           </image>
+                        </ImageView>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="875.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-color: #ffffff;">
+                           <image>
+                              <Image url="@../images/edit.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets right="10.0" />
+               </padding>
+            </VBox>
+         </content>
+      </ScrollPane>
+      <StackPane fx:id="deletePopUp" layoutX="-10.0" layoutY="-10.0" prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: rgba(0,0,0,0.5);" visible="false">
+         <children>
+            <VBox alignment="CENTER" maxHeight="300.0" maxWidth="600.0" spacing="30.0" style="-fx-background-color: #161E31; -fx-background-radius: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 0);">
+               <children>
+                  <Label fx:id="textDelete" alignment="CENTER" prefWidth="500.0" text="Apakah anda yakin ingin menghapus murid bernama Rara? Semua data dan akses yang ada di akun ini akan dihapus" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="20.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </Label>
+                  <HBox alignment="CENTER" spacing="50.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#onDeleteCancel" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: #FF0000; -fx-background-radius: 10;" text="Tidak" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="18.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#onDeleteConfirm" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: #28a745; -fx-background-radius: 10;" text="Ya" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="18.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="20.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+         </children>
+      </StackPane>
+   </children>
+</AnchorPane>

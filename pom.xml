@@ -20,6 +20,7 @@
             <artifactId>javafx-fxml</artifactId>
             <version>13</version>
         </dependency>
+        <!-- https://mvnrepository.com/artifact/com.mysql/mysql-connector-j -->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
@@ -41,7 +42,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.4</version>
                 <configuration>
-                    <mainClass>com.bootcamp.projetcpbo.App</mainClass>
+                    <mainClass>com.bootcamp.projectpbo.App</mainClass>
                 </configuration>
                 <executions>
                     <execution>
@@ -85,5 +86,4 @@
             </plugin>
         </plugins>
     </build>
-    <name>Bootcamp</name>
 </project>

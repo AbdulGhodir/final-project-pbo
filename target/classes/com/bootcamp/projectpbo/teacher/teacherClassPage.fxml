@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="800.0" prefWidth="1050.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.teacher.TeacherClassController">
+   <children>
+      <Label layoutX="80.0" layoutY="50.0" text="Kelas Saya" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="36.0" />
+         </font>
+      </Label>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="80.0" layoutY="165.0" prefHeight="594.0" prefWidth="930.0" style="-fx-background: transparent; -fx-background-color: transpare; -fx-base: #2d3250;">
+         <content>
+            <VBox fx:id="listKursus" alignment="CENTER_LEFT" fillWidth="false" prefWidth="960.0" spacing="25.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="930.0" spacing="20.0">
+                     <children>
+                        <AnchorPane prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="330.0" layoutY="10.0" prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="930.0" spacing="20.0">
+                     <children>
+                        <AnchorPane prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="330.0" layoutY="10.0" prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: #2d3250; -fx-background-radius: 20;">
+                           <children>
+                              <VBox layoutX="20.0" layoutY="25.0" spacing="20.0">
+                                 <children>
+                                    <Label alignment="CENTER" style="-fx-background-color: #f9b17a; -fx-background-radius: 5; -fx-text-fill: #000; -fx-padding: 5 10 5 10;" text="Web Dev" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label prefWidth="250.0" style="-fx-text-fill: #fff;" text="Dasar Dasar HTML CSS Java Script" wrapText="true">
+                                       <font>
+                                          <Font name="HelveticaCE-Bold" size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <Label alignment="TOP_LEFT" prefHeight="40.0" prefWidth="250.0" style="-fx-text-fill: #b9b9b9;" text="Backend development menggunakan Node JS dan Express." textFill="#b9b9b9" wrapText="true">
+                                       <font>
+                                          <Font name="Helvetica" size="10.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+      <Label layoutX="80.0" layoutY="105.0" text="Daftar materi yang Anda ajarkan saat ini." textFill="#b9b9b9">
+         <font>
+            <Font name="HelveticaCE-Bold" size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

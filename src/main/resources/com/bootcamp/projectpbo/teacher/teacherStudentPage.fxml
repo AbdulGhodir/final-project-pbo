@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1050.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.teacher.TeacherStudentController">
+   <children>
+      <Label layoutX="80.0" layoutY="83.0" text="Daftar Murid" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="36.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="40.0" arcWidth="40.0" fill="#2d3250" height="570.0" layoutX="80.0" layoutY="162.0" width="900.0" />
+      <HBox alignment="CENTER" layoutX="85.0" layoutY="165.0" prefHeight="60.0" prefWidth="890.0" spacing="5.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 2 0;">
+         <children>
+            <Label alignment="CENTER" layoutX="153.0" layoutY="28.0" prefWidth="50.0" text="No" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="300.0" text="Nama Lengkap" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="300.0" text="Username" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="85.0" layoutY="225.0" prefHeight="495.0" prefWidth="890.0" style="-fx-background: transparent; -fx-background-color: transpare; -fx-base: #2d3250;">
+         <content>
+            <VBox fx:id="listAllStudent" style="-fx-background-color: transparent;">
+               <children>
+                  <HBox alignment="CENTER" fillHeight="false" prefHeight="70.0" prefWidth="890.0" spacing="5.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 1 0;">
+                     <children>
+                        <Label alignment="CENTER" prefWidth="50.0" text="1" textFill="#9ca3af">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="300.0" text="Abdul Ghodir" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="300.0" text="abdulghodir" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>

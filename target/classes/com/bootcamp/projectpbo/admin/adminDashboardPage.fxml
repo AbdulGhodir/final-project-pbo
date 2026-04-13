@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.admin.AdminDashboardController">
+   <children>
+      <Group>
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2d3250" height="800.0" stroke="BLACK" strokeType="INSIDE" width="230.0" />
+            <Rectangle arcHeight="20.0" arcWidth="20.0" fill="#f9b17a" height="45.0" layoutX="17.0" layoutY="175.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="195.0" />
+            <Group layoutX="78.0" layoutY="48.0">
+               <children>
+                  <Label fx:id="namaLabel" layoutX="-1.0" layoutY="6.0" text="Abdul Ghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameLabel" layoutY="32.0" text="abdulghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="12.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Circle centerX="27.0" centerY="30.0" layoutX="14.0" layoutY="44.0" radius="27.0" stroke="BLACK" strokeType="INSIDE">
+               <fill>
+                  <LinearGradient endX="1.0" endY="0.7045454563516559" startX="0.29545456171035767" startY="0.606060569936579">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color green="0.5166666507720947" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+            </Circle>
+            <Label fx:id="dashboardButton" accessibleRole="BUTTON" layoutX="66.0" layoutY="185.0" onMouseClicked="#dashboardClick" text="Dashboard" textFill="#2d3250">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="245.0">
+               <children>
+                  <Label text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="24.0" text="Kursus" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Label fx:id="kelolaKursusButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="311.0" onMouseClicked="#kelolaKursusClick" text="Kelola Kursus" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Label fx:id="kelolaKategoriButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="356.0" onMouseClicked="#kelolaKategoriClick" text="Kelola Kategori" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="423.0">
+               <children>
+                  <Label text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="24.0" text="Pengguna" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Label fx:id="kelolaPengajarButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="489.0" onMouseClicked="#kelolaPengajarClick" text="Kelola Pengajar" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Label fx:id="kelolaAnggotaButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="534.0" onMouseClicked="#kelolaAnggotaClick" text="Kelola Anggota" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Button fx:id="logoutButton" ellipsisString="" layoutX="45.0" layoutY="715.0" mnemonicParsing="false" onAction="#onLogoutButtonClick" prefHeight="40.0" prefWidth="140.0" style="-fx-background-color: red; -fx-background-radius: 12;" text="Logout" textFill="WHITE">
+               <font>
+                  <Font name="Helvetica" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </Group>
+      <Group layoutX="300.0" layoutY="68.0">
+         <children>
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#f9b17a" height="162.0" stroke="BLACK" strokeType="INSIDE" width="281.0" />
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#2d3250" height="162.0" layoutX="5.0" stroke="BLACK" strokeType="INSIDE" width="276.0" />
+            <Label graphicTextGap="0.0" layoutX="40.0" layoutY="22.0" text="TOTAL ANGGOTA" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+            </Label>
+            <Label fx:id="totalStudent" layoutX="40.0" layoutY="50.0" text="99" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="70.0" />
+               </font>
+            </Label>
+         </children>
+      </Group>
+      <Group layoutX="620.0" layoutY="68.0">
+         <children>
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#f9b17a" height="162.0" stroke="BLACK" strokeType="INSIDE" width="281.0" />
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#2d3250" height="162.0" layoutX="5.0" stroke="BLACK" strokeType="INSIDE" width="276.0" />
+            <Label graphicTextGap="0.0" layoutX="40.0" layoutY="22.0" text="TOTAL PENGAJAR" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+            </Label>
+            <Label fx:id="totalTeacher" layoutX="40.0" layoutY="50.0" text="10" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="70.0" />
+               </font>
+            </Label>
+         </children>
+      </Group>
+      <Group layoutX="940.0" layoutY="68.0">
+         <children>
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#f9b17a" height="162.0" stroke="BLACK" strokeType="INSIDE" width="281.0" />
+            <Rectangle arcHeight="60.0" arcWidth="60.0" fill="#2d3250" height="162.0" layoutX="5.0" stroke="BLACK" strokeType="INSIDE" width="276.0" />
+            <Label graphicTextGap="0.0" layoutX="40.0" layoutY="22.0" text="TOTAL KURSUS" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+            </Label>
+            <Label fx:id="totalKursus" layoutX="40.0" layoutY="50.0" text="17" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="70.0" />
+               </font>
+            </Label>
+         </children>
+      </Group>
+      <Label layoutX="300.0" layoutY="254.0" text="Kursus Paling Populer" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="30.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="40.0" arcWidth="40.0" fill="#2d3250" height="433.0" layoutX="300.0" layoutY="303.0" stroke="BLACK" strokeType="INSIDE" width="921.0" />
+      <HBox alignment="CENTER" layoutX="324.0" layoutY="305.0" prefHeight="75.0">
+         <children>
+            <Label alignment="CENTER" prefWidth="220.0" text="Nama Kursus" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="220.0" text="Kategori Kursus" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="220.0" text="Pengajar" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="220.0" text="Jumlah Anggota" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <Line endX="897.0" layoutX="324.0" layoutY="375.0" startX="-25.5999755859375" stroke="#161e31" />
+      <VBox fx:id="listKursusPopuler" layoutX="324.0" layoutY="375.0" scaleZ="-20.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="70.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Dasar-Dasar HTML, CSS, dan JavaScript" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Web Developer" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Rara" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="31" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="70.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Deep Learning &amp; Computer Vision" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Data Science" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Abdul" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="25" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="70.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="220.0" text="UI/UX Design untuk Pemula (Figma)" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="UI/UX" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Candra Kusuma" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="24" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="70.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Full-Stack Web Developer" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Web Developer" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Firdi" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="12" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="70.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Ethical Hacking &amp; Penetration Testing" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="CyberSecurity" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="Senpai" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" prefWidth="220.0" text="7" textFill="WHITE">
+                     <font>
+                        <Font name="Helvetica" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

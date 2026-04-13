@@ -1,0 +1,1055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.admin.AdminKursusController">
+   <children>
+      <Group>
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2d3250" height="800.0" stroke="BLACK" strokeType="INSIDE" width="230.0" />
+            <Rectangle arcHeight="20.0" arcWidth="20.0" fill="#f9b17a" height="45.0" layoutX="17.0" layoutY="300.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="195.0" />
+            <Group layoutX="78.0" layoutY="48.0">
+               <children>
+                  <Label fx:id="namaLabel" layoutX="-1.0" layoutY="6.0" text="Abdul Ghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameLabel" layoutY="32.0" text="abdulghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="12.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Circle centerX="27.0" centerY="30.0" layoutX="14.0" layoutY="44.0" radius="27.0" stroke="BLACK" strokeType="INSIDE">
+               <fill>
+                  <LinearGradient endX="1.0" endY="0.7045454563516559" startX="0.29545456171035767" startY="0.606060569936579">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color green="0.5166666507720947" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+            </Circle>
+            <Label fx:id="dashboardButton" accessibleRole="BUTTON" layoutX="66.0" layoutY="185.0" onMouseClicked="#dashboardClick" text="Dashboard" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="245.0">
+               <children>
+                  <Label text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="24.0" text="Kursus" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Group>
+            <Label fx:id="kelolaKursusButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="311.0" onMouseClicked="#kelolaKursusClick" text="Kelola Kursus" textFill="#2d3250">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Label fx:id="kelolaKategoriButton" accessibleRole="BUTTON" layoutX="47.0" layoutY="356.0" onMouseClicked="#kelolaKategoriClick" text="Kelola Kategori" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+            <Group layoutX="18.0" layoutY="428.0">
+               <children>
+                  <Label layoutY="-5.0" text="Manajemen" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutY="19.0" text="Pengguna" textFill="#676f9d">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="kelolaPengajarButton" accessibleRole="BUTTON" layoutX="29.0" layoutY="61.0" onMouseClicked="#kelolaPengajarClick" text="Kelola Pengajar" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Label>
+                  <Label fx:id="kelolaAnggotaButton" accessibleRole="BUTTON" layoutX="29.0" layoutY="106.0" onMouseClicked="#kelolaAnggotaClick" text="Kelola Anggota" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Label>
+               </children>
+            </Group>
+            <Button fx:id="logoutButton" ellipsisString="" layoutX="45.0" layoutY="715.0" mnemonicParsing="false" onAction="#onLogoutButtonClick" prefHeight="40.0" prefWidth="140.0" style="-fx-background-color: red; -fx-background-radius: 12;" text="Logout" textFill="WHITE">
+               <font>
+                  <Font name="Helvetica" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </Group>
+      <Group layoutX="300.0" layoutY="50.0">
+         <children>
+      
+                                                <Label text="Kelola Kursus" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="36.0" />
+               </font>
+            </Label>
+            
+                                                <TextField fx:id="searchField" layoutY="70.0" prefHeight="45.0" prefWidth="600.0" promptText="Cari Kursus..." style="-fx-background-color: #2d3250; -fx-text-fill: white; -fx-background-radius: 10;">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="16.0" />
+               </font>
+            </TextField>
+            
+                                                <Rectangle arcHeight="30.0" arcWidth="30.0" fill="#2d3250" height="580.0" layoutY="140.0" stroke="BLACK" strokeType="INSIDE" width="950.0" />
+            
+                                                <Button fx:id="tambahKursusButton" layoutX="739.0" layoutY="70.0" mnemonicParsing="false" onAction="#onTambahKursusButtonClick" prefHeight="45.0" prefWidth="200.0" style="-fx-background-color: #f9b17a; -fx-background-radius: 10;" text="Tambah Kursus" textFill="#2d3250">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="18.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button fx:id="cariButton" layoutX="612.0" layoutY="70.0" mnemonicParsing="false" onAction="#onCariButtonClick" prefHeight="45.0" prefWidth="50.0" style="-fx-background-color: #2d3250; -fx-background-radius: 10;" text="Cari" textFill="WHITE">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="14.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            
+                                                      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="9.0" layoutY="155.0" prefHeight="550.0" prefWidth="935.0" style="-fx-background: transparent; -fx-background-color: transpare; -fx-base: #2d3250;">
+               <content>
+                  <VBox fx:id="listAllKursus" fillWidth="false" maxWidth="900.0" spacing="15.0" style="-fx-background-color: transparent;">
+                     <children>
+                        <HBox alignment="CENTER" spacing="10.0">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                           <children>
+                              <AnchorPane prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="10.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori1" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga1" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus1" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar1" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="315.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori11" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga11" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus11" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar11" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="10.0" layoutY="10.0" spacing="10.0">
+                           <children>
+                              <AnchorPane prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori1" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga1" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus1" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar1" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton1" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="10.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori11" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga11" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus11" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar11" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="315.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori111" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga111" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus111" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar111" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="10.0" layoutY="274.0" spacing="10.0">
+                           <children>
+                              <AnchorPane prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori11" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga11" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus11" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar11" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton11" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="10.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori111" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga111" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus111" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar111" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="315.0" layoutY="10.0" prefWidth="300.0">
+                                 <children>
+                                    <VBox layoutX="0.0" layoutY="0.0" prefWidth="300.0" style="-fx-background-color: #1e293b; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #334155; -fx-border-width: 1;">
+                                       <children>
+                                          <Pane prefHeight="6.0" prefWidth="298.0" style="-fx-background-color: #3b82f6; -fx-background-radius: 10 10 0 0;" />
+                                          <VBox prefHeight="190.0" prefWidth="298.0" spacing="10.0" VBox.vgrow="ALWAYS">
+                                             <padding>
+                                                <Insets left="20.0" right="20.0" top="20.0" />
+                                             </padding>
+                                             <children>
+                                                <HBox alignment="CENTER_LEFT" prefHeight="30.0" prefWidth="200.0">
+                                                   <children>
+                                                      <Label fx:id="kategori1111" style="-fx-background-color: #172554; -fx-text-fill: #93c5fd; -fx-background-radius: 4; -fx-border-color: #1e40af; -fx-border-radius: 4;" text="WebDev">
+                                                         <font>
+                                                            <Font name="System Bold" size="10.0" />
+                                                         </font>
+                                                         <padding>
+                                                            <Insets bottom="4.0" left="8.0" right="8.0" top="4.0" />
+                                                         </padding>
+                                                      </Label>
+                                                      <Region HBox.hgrow="ALWAYS" />
+                                                      <Label fx:id="harga1111" text="Rp 150.000" textFill="#f59e0b">
+                                                         <font>
+                                                            <Font name="System Bold" size="16.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </HBox>
+                                                <Label fx:id="namaKursus1111" prefHeight="60.0" text="Dasar HTML, CSS, dan JavaScript Untuk Pemula" textFill="WHITE" wrapText="true">
+                                                   <font>
+                                                      <Font name="System Bold" size="18.0" />
+                                                   </font>
+                                                   <VBox.margin>
+                                                      <Insets top="5.0" />
+                                                   </VBox.margin>
+                                                </Label>
+                                                <Label fx:id="namaPengajar1111" text="Eko Kurniawan" textFill="#cbd5e1">
+                                                   <font>
+                                                      <Font name="System Bold" size="12.0" />
+                                                   </font>
+                                                   <graphic>
+                                                      <Label text="Pengajar:" textFill="#94a3b8">
+                                                         <font>
+                                                            <Font size="12.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </graphic>
+                                                </Label>
+                                             </children>
+                                          </VBox>
+                                          <HBox alignment="CENTER" prefHeight="50.0" prefWidth="298.0" spacing="10.0" style="-fx-background-color: #0f172a; -fx-background-radius: 0 0 12 12; -fx-border-color: #334155; -fx-border-width: 1 0 0 0;">
+                                             <VBox.margin>
+                                                <Insets />
+                                             </VBox.margin>
+                                             <children>
+                                                <Button fx:id="viewButton1111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #1d4ed8; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="deleteButton1111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #b91c1c; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                                <Button fx:id="editButton1111" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="30.0" prefWidth="85.0" style="-fx-background-color: #15803d; -fx-cursor: hand;" textFill="WHITE">
+                                                   <graphic>
+                                                      <SVGPath content="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="WHITE" scaleX="0.8" scaleY="0.8" />
+                                                   </graphic>
+                                                   <padding>
+                                                      <Insets bottom="6.0" top="6.0" />
+                                                   </padding>
+                                                </Button>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <effect>
+                                          <DropShadow blurType="GAUSSIAN" height="20.0" radius="9.5" width="20.0">
+                                             <color>
+                                                <Color opacity="0.15" />
+                                             </color>
+                                          </DropShadow>
+                                       </effect>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </HBox>
+                     </children>
+                     <padding>
+                        <Insets right="10.0" />
+                     </padding>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </Group>
+      <Group fx:id="popUpDelete" layoutX="230.0" visible="false">
+         <children>
+            <Rectangle fill="#000000" height="800.0" opacity="0.6" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="1050.0" />
+            <Pane layoutX="330.0" layoutY="285.0" prefHeight="250.0" prefWidth="420.0" style="-fx-background-color: #121726; -fx-background-radius: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 0);">
+               <children>
+                  <Label fx:id="deleteText" alignment="CENTER" contentDisplay="CENTER" layoutX="20.0" layoutY="30.0" prefWidth="380.0" text="Apakah anda yakin ingin menghapus kursus yang bernama apa kek di kategori pemrograman?" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Helvetica" size="18.0" />
+                     </font>
+                  </Label>
+                  <Button layoutX="100.0" layoutY="160.0" mnemonicParsing="false" onAction="#onDeleteConfirm" prefHeight="40.0" prefWidth="75.0" style="-fx-background-color: #16a308; -fx-background-radius: 8; -fx-cursor: hand;" text="Ya" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                  </Button>
+                  <Button layoutX="240.0" layoutY="160.0" mnemonicParsing="false" onAction="#onDeleteCancel" prefHeight="40.0" prefWidth="75.0" style="-fx-background-color: #ff0000; -fx-background-radius: 8; -fx-cursor: hand;" text="Tidak" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                  </Button>
+               </children>
+            </Pane>
+         </children>
+      </Group>
+   </children>
+</AnchorPane>

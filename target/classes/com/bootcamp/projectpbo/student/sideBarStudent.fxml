@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="container" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.student.SideBarStudentController">
+   <left>
+      <AnchorPane prefHeight="800.0" prefWidth="230.0" style="-fx-background-color: #161E31;" BorderPane.alignment="CENTER">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2d3250" height="800.0" stroke="BLACK" strokeType="INSIDE" width="230.0" />
+            <Group layoutX="78.0" layoutY="48.0" onMouseClicked="#onProfileClick">
+               <children>
+                  <Label fx:id="namaLabel" layoutX="-1.0" layoutY="6.0" text="Abdul Ghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameLabel" layoutY="32.0" text="abdulghodir" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="12.0" />
+                     </font>
+                  </Label>
+               </children>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Group>
+            <Circle centerX="27.0" centerY="30.0" layoutX="14.0" layoutY="44.0" radius="27.0" stroke="BLACK" strokeType="INSIDE">
+               <fill>
+                  <LinearGradient endX="1.0" endY="0.7045454563516559" startX="0.29545456171035767" startY="0.606060569936579">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color green="0.5166666507720947" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+            </Circle>
+            <Button ellipsisString="" layoutX="45.0" layoutY="715.0" mnemonicParsing="false" onAction="#onLogoutButtonClick" prefHeight="40.0" prefWidth="140.0" style="-fx-background-color: red; -fx-background-radius: 12;" text="Logout" textFill="WHITE">
+               <font>
+                  <Font name="Helvetica" size="20.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <VBox layoutX="25.0" layoutY="150.0" spacing="25.0">
+               <children>
+                  <Button fx:id="berandaButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#onBerandaClick" prefHeight="45.0" prefWidth="180.0" style="-fx-background-color: #f9b17a; -fx-alignment: CENTER_LEFT; -fx-background-radius: 10;" text="Beranda" textAlignment="CENTER" textFill="#2d3250">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="25.0" />
+                     </padding>
+                  </Button>
+                  <Button fx:id="semuaKelasButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#onSemuaKelasClick" prefHeight="45.0" prefWidth="180.0" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT; -fx-background-radius: 10;" text="Semua Kelas" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="25.0" />
+                     </padding>
+                  </Button>
+                  <Button fx:id="kelasSayaButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#onKelasSayaClick" prefHeight="45.0" prefWidth="180.0" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT; -fx-background-radius: 10;" text="Kelas Saya" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="25.0" />
+                     </padding>
+                  </Button>
+                  <Button fx:id="jadwalButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#onJadwalClick" prefHeight="45.0" prefWidth="180.0" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT; -fx-background-radius: 10;" text="Jadwal" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="HelveticaCE-Bold" size="16.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="25.0" />
+                     </padding>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </left>
+</BorderPane>

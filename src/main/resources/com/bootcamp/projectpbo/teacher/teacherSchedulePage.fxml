@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1050.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.teacher.TeacherScheduleController">
+   <children>
+      <Label layoutX="80.0" layoutY="65.0" text="Jadwal" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="32.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="25" arcWidth="25" fill="#2d3250" height="610.0" layoutX="80.0" layoutY="130.0" width="890.0" />
+      <HBox alignment="CENTER" layoutX="80.0" layoutY="140.0" prefHeight="60.0" prefWidth="890.0" spacing="5.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 2 0;">
+         <children>
+            <Label alignment="CENTER" prefWidth="250.0" text="Hari &amp; Waktu" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="200.0" text="Nama Murid" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="200.0" text="Kursus" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefWidth="150.0" text="Status" textFill="#9ca3af">
+               <font>
+                  <Font name="HelveticaCE-Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="80.0" layoutY="200.0" prefHeight="525.0" prefWidth="890.0" style="-fx-background: transparent; -fx-background-color: transpare; -fx-base: #2d3250;">
+         <content>
+            <VBox fx:id="listAllJadwal" style="-fx-background-color: transparent;">
+               <children>
+                  <HBox alignment="CENTER" fillHeight="false" prefHeight="70.0" prefWidth="890.0" spacing="5.0" style="-fx-border-color: #161e31; -fx-border-width: 0 0 1 0;">
+                     <children>
+                        <Label alignment="CENTER" prefWidth="250.0" text="Dasar-Dasar HTML, CSS, dan JavaScript" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="200.0" text="Web Developer" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="200.0" text="Rara" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" prefWidth="150.0" text="100000000" textFill="WHITE">
+                           <font>
+                              <Font name="HelveticaCE-Bold" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+
+         </children>
+</AnchorPane>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1050.0" style="-fx-background-color: #161E31;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bootcamp.projectpbo.student.StudentSemuaKelasController">
+   <children>
+      <Label layoutX="40.0" layoutY="40.0" text="Semua Kursus" textFill="WHITE">
+         <font>
+            <Font name="HelveticaCE-Bold" size="36.0" />
+         </font>
+      </Label>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="50.0" layoutY="160.0" prefHeight="595.0" prefWidth="970.0" style="-fx-base: #2d3250; -fx-background-color: transpare; -fx-background: transparent;">
+         <content>
+            <VBox fx:id="listKursus" alignment="CENTER_LEFT" fillWidth="false" spacing="30.0" />
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>
